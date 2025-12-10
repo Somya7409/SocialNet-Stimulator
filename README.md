@@ -157,21 +157,5 @@ SUGGEST_FRIENDS Ram 3
 SUGGEST_FRIENDS Rupal 3
 </code></pre>
 
-<hr>
-
-<h2>📄 Repository Description (Use on GitHub)</h2>
-
-<p><strong>Short Description:</strong></p>
-<p>
-An in-memory C++ social network simulator using custom AVL trees, merge sort, graph BFS, and manual data structures for posts, friendships, and recommendations.
-</p>
-
-<p><strong>Technical Variant:</strong></p>
-<p>
-C++ social network backend model with AVL-based posts, BFS-based degrees of separation, and custom friend recommendation algorithms.
-</p>
-
-<hr>
-
 </body>
 </html>
